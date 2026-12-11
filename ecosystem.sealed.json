@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-manufacturing-command-center",
+  "iv": "oS4ArtFbteHV6-eH",
+  "authTag": "9ZfAzyTne-May_I-iQAGYQ",
+  "ciphertext": "lTI2kX3e2yYUoCgMEEi9DjT8H2Gp79aMjBTxaGSxxOU6Mxd3JBsmUdKdON45WoZ0B8RD057Pz4bcgDdrnu4ev62xKW705YOkXsrENFu5C49y0hJIDEb0XwhVPhuExewVKAT7hZhNlZdH6IeKjxO1tG5gzSiCYq5vjZPJ98aV28w3CoYOGsSn7ll7gfxS-2sFvWAxG0gp5VKBRm2c7ol_4IGBYm-IjXjQtMLnFDw2p4gi8oyU5953wx_HBHVkg2SCoUgfeL_7-nG6hrvfxvXX9LF3teO03zBqYFA3v7nr1nDxLjxd9jPR4hKekmVEps5vLFtoCFV86Xf9gVeyWmIwEs_0-9tCTwUadtcxzaHgYW_qRa3F6kl72DrdbseHYy0YOOaUuTOY1pj1VQSs7C0Jzu8nAWZTX9BmasbTN1kmQKQtptwGKjOaFbJTIN92m514dN5GfeYinA7OTPIZzt0BUItY-TRafQu5Is40--nM_fXzeGJuQISyqzxXuWgzy_KoiB7ws844dG7tG0sTITw0taDGqjWhkfU8rJ5XXqN94yD7SxZ2QEH3ljdXrAQJQmfU9lzFTZitLEG8bQovQZH0T7NlB83e3w_fsoA6K-mvCeheJRnOu7pcFZBIjOkaPkWhoJT7aI4AVUCtr0rMcO0H2sVB5KZa35b6XbcuSf3RmbBNWQUj78TaiPOL6r_tWSnzrLpIepxhaWuaUl1J1MNWdFq_kctodSKmZsb8UtXy-n3fTa13A4RI9ON8bDfDUewvOXCLResjY4eYDp1XfyWujtMKxyYWaw",
+  "encryptedAt": "2026-12-11T09:19:55.845Z"
+}
